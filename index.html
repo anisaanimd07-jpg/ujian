@@ -36,44 +36,34 @@
 </head>
 <body class="antialiased selection:bg-ubuntu-orange selection:text-white">
 
-    <!-- Navbar -->
-    <nav class="sticky top-0 z-50 glass-card border-b border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-20">
-                <div class="flex items-center gap-3">
-                    <div class="w-11 h-11 rounded-xl bg-slate-900/90 p-1 border border-slate-700 flex items-center justify-center shadow-md">
-                        <svg viewBox="0 0 100 100" class="w-full h-full">
-                            <polygon points="50,5 95,35 78,92 22,92 5,35" fill="#02529C" stroke="#22C55E" stroke-width="4"/>
-                            <polygon points="50,20 80,50 50,80 20,50" fill="#1E293B" stroke="#FACC15" stroke-width="2.5"/>
-                            <rect x="34" y="36" width="20" height="28" fill="#FFFFFF"/>
-                            <polygon points="50,50 75,35 75,65" fill="#FACC15"/>
-                        </svg>
-                    </div>
-                    <div class="w-11 h-11 rounded-xl bg-slate-900/90 p-1 border border-slate-700 flex items-center justify-center shadow-md">
-                        <svg viewBox="0 0 100 100" class="w-full h-full">
-                            <circle cx="50" cy="50" r="44" fill="#0095FF" stroke="#0F172A" stroke-width="3"/>
-                            <circle cx="50" cy="50" r="33" fill="#FACC15" stroke="#0F172A" stroke-width="2.5"/>
-                            <polygon points="50,22 41,62 59,62" fill="none" stroke="#0F172A" stroke-width="2.5"/>
-                            <line x1="45" y1="42" x2="55" y2="42" stroke="#0F172A" stroke-width="2"/>
-                            <line x1="43" y1="52" x2="57" y2="52" stroke="#0F172A" stroke-width="2"/>
-                            <rect x="40" y="65" width="20" height="12" rx="1.5" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
-                            <line x1="37" y1="79" x2="63" y2="79" stroke="#0F172A" stroke-width="2.5"/>
-                        </svg>
-                    </div>
-                    <div>
-                        <span class="text-xs font-bold tracking-wider uppercase text-tkj-yellow block">SMK Banjar Asri Cimaung</span>
-                        <span class="text-base sm:text-lg font-extrabold text-white tracking-tight">TKJ <span class="text-ubuntu-orange">Ubuntu</span> Lab</span>
-                    </div>
+<!-- Navbar -->
+<nav class="sticky top-0 z-50 glass-card border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+            <!-- Logos & Brand -->
+            <div class="flex items-center gap-3">
+                
+                <!-- 1. Letak Foto Logo Yayasan -->
+                <div class="w-11 h-11 rounded-xl bg-slate-900/90 p-1 border border-slate-700 flex items-center justify-center shadow-md overflow-hidden" title="Yayasan Tri Karya Pembangunan Banjar Asri">
+                    <img src="logo-yayasan.jpg" alt="Logo Yayasan" class="w-full h-full object-contain">
                 </div>
-                <div class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-300">
-                    <a href="#materi" class="hover:text-ubuntu-orange transition">Materi Dasar</a>
-                    <a href="#terminal-sim" class="hover:text-ubuntu-orange transition">Simulasi Terminal</a>
-                    <a href="#cheatsheet" class="hover:text-ubuntu-orange transition">Cheat Sheet</a>
-                    <a href="#kuis" class="px-4 py-2 rounded-lg bg-ubuntu-orange hover:bg-orange-600 text-white font-semibold transition">Uji Pemahaman</a>
+
+                <!-- 2. Letak Foto Logo TKJ SMK Banjar Asri -->
+                <div class="w-11 h-11 rounded-xl bg-slate-900/90 p-1 border border-slate-700 flex items-center justify-center shadow-md overflow-hidden" title="Teknik Komputer dan Jaringan - SMK Banjar Asri Cimaung">
+                    <img src="logo-tkj.jpg" alt="Logo TKJ SMK" class="w-full h-full object-contain">
+                </div>
+
+                <div>
+                    <span class="text-xs font-bold tracking-wider uppercase text-tkj-yellow block">SMK Banjar Asri Cimaung</span>
+                    <span class="text-base sm:text-lg font-extrabold text-white tracking-tight">TKJ <span class="text-ubuntu-orange">Ubuntu</span> Lab</span>
                 </div>
             </div>
+
+            <!-- Menu Navigasi Lainnya... -->
         </div>
-    </nav>
+    </div>
+</nav>
+    
 
     <!-- Hero Section -->
     <header class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28 border-b border-slate-800/80">
